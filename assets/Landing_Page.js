@@ -93,7 +93,7 @@ counters.forEach((counter) => {
       toggleActions: "play none none none",
     },
     onUpdate: () => {
-      counter.innerText =
+      counter.textContent =
         Math.ceil(count.value) +
         (isPercent ? " %" : "") +
         (isPlus ? "+" : "");
