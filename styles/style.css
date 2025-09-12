@@ -65,7 +65,7 @@ h2:after {
   display: inline-block;
   padding: 12px 30px;
   background: var(--secondary);
-  color: white;
+  color: var(--dark);
   border-radius: 30px;
   text-decoration: none;
   font-weight: 500;
@@ -758,4 +758,15 @@ footer {
   .faq {
     padding: 70px 0;
   }
+}
+
+/* Accessibility Focus Styles */
+a:focus,
+button:focus,
+select:focus,
+input:focus,
+textarea:focus,
+[tabindex]:not([tabindex="-1"]):focus {
+  outline: 3px solid #3498db; /* A bright blue outline */
+  outline-offset: 2px;
 }
