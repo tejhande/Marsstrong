@@ -77,7 +77,7 @@ h2:after {
 }
 
 .btn:hover {
-  background: transparent;
+  background: white;
   color: var(--secondary);
   transform: translateY(-3px);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
