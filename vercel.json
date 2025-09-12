@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "marsstrong.vercel.app"
+        }
+      ],
+      "destination": "https://marsstrong.biz/$1",
+      "permanent": true
+    }
+  ]
+}
