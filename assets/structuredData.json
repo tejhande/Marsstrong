@@ -1,11 +1,11 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://marsstrong.biz/#organization",
+  "@id": "https://marsstrong.xyz/#organization",
   "name": "Marsstrong International",
   "legalName": "Marsstrong International Private Limited",
-  "url": "https://marsstrong.biz/",
-  "logo": "https://marsstrong.biz/images/logo.png",
+  "url": "https://marsstrong.xyz/",
+  "logo": "https://marsstrong.xyz/images/logo.png",
   "description": "Marsstrong International provides comprehensive business solutions including company incorporation, tax filings, shipping & logistics, import-export facilitation in India. We offer services like company registration, GST, DGFT services, customs clearance, and more.",
   "founder": {
     "@type": "Person",
@@ -23,7 +23,7 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+91-87880-15377",
-    "email": "contact@marsstrong.biz"
+    "email": "contact@marsstrong.xyz"
   },
   "sameAs": [
     "https://www.facebook.com/marsstrong",
