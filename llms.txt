@@ -1,0 +1,22 @@
+# Marsstrong International
+
+> Marsstrong International is an ISO 9001:2015 certified Export-Import (EXIM) consultancy, corporate registration, and Software IT Solutions firm in India (est. 2017), serving 1000+ businesses pan-India.
+
+## Core Services
+- **Export-Import Consultancy**: International trade regulations, documentation, and market strategies.
+- **Company Registration**: Pvt Ltd, LLP, OPC, and NRI business registrations in India.
+- **DGFT Services**: Advance License, EPCG, RODTEP, SEIS, RoSCTL schemes, and SCOMET export licensing.
+- **GST & Tax Compliance**: GST registration, filing, refunds, income tax assistance, and statutory compliance.
+- **Shipping & Logistics**: Customs clearance, freight forwarding, EXIM documentation, and port logistics.
+- **IEC Code Registration**: Import Export Code registration and renewal.
+- **Software IT Solutions**: Custom software development, web applications, and IT consulting.
+
+## Key Pages
+- [Home](https://marsstrong.xyz/): Overview of EXIM consultancy, company registration, DGFT, GST, logistics, and Software IT Solutions.
+- [Tech Internship Portal](https://marsstrong.xyz/internship.html): Technical internships across 9 domains (Frontend, Backend, MERN Stack, Database, Core Java, Python, GitHub, Postman API Testing, Bootstrap).
+
+## Contact Information
+- **Mumbai Office**: 107, Dynamic Crest, Dombivli East, Thane - 421204, Maharashtra, India
+- **Phone**: +91 87880 15377
+- **Email**: contact@marsstrong.biz, sales@marsstrong.biz
+- **LinkedIn**: https://www.linkedin.com/company/marsstrong/
