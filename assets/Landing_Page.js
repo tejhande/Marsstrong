@@ -1,103 +1,200 @@
-// Mobile Navigation Toggle
-document.querySelector(".mobile-toggle").addEventListener("click", function () {
-  const nav = document.querySelector("nav ul");
-  nav.style.display = nav.style.display === "flex" ? "none" : "flex";
-});
+/**
+ * Marsstrong International — Main Interactive Script
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// FAQ Accordion
-const faqItems = document.querySelectorAll(".faq-item");
-faqItems.forEach((item) => {
-  const question = item.querySelector(".faq-question");
-  question.addEventListener("click", () => {
-    item.classList.toggle("active");
-  });
-});
+  /* 1. Sticky Header Scroll State */
+  const siteHeader = document.getElementById('siteHeader');
+  const handleHeaderScroll = () => {
+    if (!siteHeader) return;
+    siteHeader.classList.toggle('scrolled', window.scrollY > 24);
+  };
+  window.addEventListener('scroll', handleHeaderScroll, { passive: true });
+  handleHeaderScroll();
 
-// Form Submission
-document.getElementById("enquiryForm").addEventListener("submit", function (e) {
-//   e.preventDefault();
+  /* 2. Mobile Navigation Drawer */
+  const mobileToggle = document.getElementById('mobileToggle');
+  const mobileDrawer = document.getElementById('mobileDrawer');
 
-  // Form validation
-  const name = document.getElementById("name").value;
-  const email = document.getElementById("email").value;
-  const phone = document.getElementById("phone").value;
-  const message = document.getElementById("message").value;
-
-  if (name && email && phone && message) {
-    // In a real scenario, you would send this data to your server
-    alert(
-      "Thank you for your enquiry! Our team will contact you within 24 hours."
-    );
-    this.reset();
-  } else {
-    alert("Please fill in all required fields.");
-  }
-});
-
-// Smooth Scrolling
-document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-  anchor.addEventListener("click", function (e) {
-    e.preventDefault();
-
-    const target = document.querySelector(this.getAttribute("href"));
-    if (target) {
-      window.scrollTo({
-        top: target.offsetTop - 80,
-        behavior: "smooth",
-      });
-
-      // Close mobile menu if open
-      if (window.innerWidth <= 992) {
-        document.querySelector("nav ul").style.display = "none";
-      }
+  const closeMobileDrawer = () => {
+    if (!mobileDrawer || !mobileToggle) return;
+    mobileDrawer.classList.remove('open');
+    mobileDrawer.setAttribute('aria-hidden', 'true');
+    mobileToggle.setAttribute('aria-expanded', 'false');
+    const icon = mobileToggle.querySelector('i');
+    if (icon) {
+      icon.classList.remove('fa-xmark');
+      icon.classList.add('fa-bars');
     }
-  });
-});
+  };
 
-// GSAP Animations
-gsap.registerPlugin(ScrollTrigger);
+  if (mobileToggle && mobileDrawer) {
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.toggle('open');
+      mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
+      const icon = mobileToggle.querySelector('i');
+      if (icon) {
+        icon.classList.toggle('fa-bars', !isOpen);
+        icon.classList.toggle('fa-xmark', isOpen);
+      }
+    });
 
-// Animate elements on scroll
-gsap.utils
-  .toArray(".service-card, .feature-card, .testimonial-card")
-  .forEach((element) => {
-    gsap.from(element, {
-      scrollTrigger: {
-        trigger: element,
-        start: "top 90%",
-        toggleActions: "play none none none",
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMobileDrawer);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) {
+        closeMobileDrawer();
+        mobileToggle.focus();
+      }
+    });
+  }
+
+  /* 3. Active Navigation Link on Scroll */
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinks = document.querySelectorAll('.nav-menu .nav-link');
+
+  const updateActiveNav = () => {
+    const scrollPos = window.scrollY + 120;
+    sections.forEach((section) => {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      const id = section.getAttribute('id');
+      if (scrollPos >= top && scrollPos < top + height) {
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+        });
+      }
+    });
+  };
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+  /* 4. Scroll Reveal Animations */
+  const revealElements = document.querySelectorAll('.reveal');
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    revealElements.forEach((el) => el.classList.add('visible'));
+  } else {
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
       },
-      opacity: 0,
-      y: 50,
-      duration: 0.8,
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    revealElements.forEach((el) => revealObserver.observe(el));
+  }
+
+  /* 5. Statistics Count-Up Animation */
+  const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+  const animateCount = (el) => {
+    const target = parseInt(el.dataset.target, 10);
+    const suffix = el.dataset.suffix || '';
+    if (prefersReducedMotion) {
+      el.textContent = `${target}${suffix}`;
+      return;
+    }
+    const duration = 1400;
+    const startTime = performance.now();
+
+    const step = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.floor(eased * target);
+      el.textContent = `${current}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = `${target}${suffix}`;
+      }
+    };
+    requestAnimationFrame(step);
+  };
+
+  if (statNumbers.length > 0 && 'IntersectionObserver' in window) {
+    const statsObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateCount(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+    statNumbers.forEach((el) => statsObserver.observe(el));
+  }
+
+  /* 6. FAQ Accordion (One Open at a Time) */
+  const faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach((item) => {
+    const btn = item.querySelector('.faq-question');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('active');
+      faqItems.forEach((other) => {
+        other.classList.remove('active');
+        const otherBtn = other.querySelector('.faq-question');
+        if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+      }
     });
   });
 
-// Stats counter animation
-const counters = document.querySelectorAll(".stat-number");
+  /* 7. Contact Form Client-Side Validation */
+  const enquiryForm = document.getElementById('enquiryForm');
+  const formFeedback = document.getElementById('formFeedback');
 
-counters.forEach((counter) => {
-  // Extract numeric part from text (e.g. "100 %" becomes 100)
-  const target = parseFloat(counter.innerText.replace(/[^\d.]/g, ''));
-  const isPercent = counter.innerText.includes("%");
-  const isPlus = counter.innerText.includes("+");
+  if (enquiryForm && formFeedback) {
+    enquiryForm.addEventListener('submit', (e) => {
+      const name = enquiryForm.querySelector('#name').value.trim();
+      const email = enquiryForm.querySelector('#email').value.trim();
+      const mobile = enquiryForm.querySelector('#mobile').value.trim();
+      const message = enquiryForm.querySelector('#message').value.trim();
 
-  const count = { value: 0 };
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const phoneDigits = mobile.replace(/\D/g, '');
 
-  gsap.to(count, {
-    value: target,
-    duration: 2,
-    scrollTrigger: {
-      trigger: counter,
-      start: "top 90%",
-      toggleActions: "play none none none",
-    },
-    onUpdate: () => {
-      counter.textContent =
-        Math.ceil(count.value) +
-        (isPercent ? " %" : "") +
-        (isPlus ? "+" : "");
-    },
-  });
+      formFeedback.className = 'form-feedback';
+      formFeedback.textContent = '';
+
+      if (name.length < 2) {
+        e.preventDefault();
+        formFeedback.classList.add('error');
+        formFeedback.textContent = 'Please enter your full name.';
+        return;
+      }
+
+      if (!emailRegex.test(email)) {
+        e.preventDefault();
+        formFeedback.classList.add('error');
+        formFeedback.textContent = 'Please enter a valid email address.';
+        return;
+      }
+
+      if (phoneDigits.length < 10) {
+        e.preventDefault();
+        formFeedback.classList.add('error');
+        formFeedback.textContent = 'Please enter a valid phone number (at least 10 digits).';
+        return;
+      }
+
+      if (message.length < 10) {
+        e.preventDefault();
+        formFeedback.classList.add('error');
+        formFeedback.textContent = 'Please provide a brief description of your requirements.';
+        return;
+      }
+    });
+  }
 });
-

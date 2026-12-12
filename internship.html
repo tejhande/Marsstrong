@@ -4,488 +4,536 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
   <meta name="description"
-    content="Explore Computer Science and IT internships at Marsstrong (Marsstrong International). Apply for Frontend, Backend, Full Stack, and Database roles." />
-  <title>Marsstrong Internships | Computer &amp; IT Careers at Marsstrong International</title>
-  <link rel="canonical" href="https://marsstrong.xyz/internship.html" />
-  <meta property="og:title" content="Marsstrong Internships | Computer &amp; IT Careers" />
-  <meta property="og:description"
-    content="Kickstart your career in Computer Science and IT with Marsstrong International internships." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://marsstrong.xyz/internship.html" />
-  <meta property="og:image" content="https://marsstrong.xyz/images/logo1.png" />
-  <meta property="og:site_name" content="Marsstrong International" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Marsstrong Internships | Marsstrong International" />
-  <meta name="twitter:description"
-    content="Apply for Frontend, Backend, Full Stack, and Database internships at Marsstrong." />
-  <meta name="twitter:image" content="https://marsstrong.xyz/images/logo1.png" />
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Marsstrong Internships",
-      "url": "https://marsstrong.xyz/internship.html",
-      "isPartOf": {
-        "@id": "https://marsstrong.xyz/#website"
-      },
-      "about": {
-        "@id": "https://marsstrong.xyz/#organization"
-      }
-    }
-  </script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    content="Launch your tech career with Marsstrong. Explore 9 technical internship domains in Frontend, Backend, Full Stack, Database, and Developer Tools." />
+  <title>Marsstrong | Tech Internship Portal</title>
+  <link rel="icon" type="image/png" href="images/logo1.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="internship.css" />
-  <link rel="shortcut icon" href="images/neww.webp" type="image/x-icon" />
 </head>
 
 <body>
-  <!-- Header Section -->
-  <header>
-    <div class="decoration circle"></div>
-    <div class="decoration triangle"></div>
+  <!-- 2. Navigation Bar -->
+  <header class="site-header" id="siteHeader">
     <div class="container">
-      <div class="header-content">
-        <h1>Marsstrong</h1>
-        <p>
-          Find the perfect internship opportunity to kickstart your career in
-          Computer Science and Information Technology
-        </p>
-        <div class="header-btns">
-          <a href="#internships" class="btn btn-primary">Browse Internships</a>
-          <a href="#application" class="btn btn-outline">Apply Now</a>
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo1.png" alt="Marsstrong Logo" width="38" height="38" />
+          <span>Marsstrong</span>
+          <span class="brand-logo__badge">Internships</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="#internships" class="nav-link active">Internships</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#footer" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#apply" class="btn btn-primary">Apply Now</a>
         </div>
-      </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul class="mobile-drawer__links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="#internships" class="nav-link">Internships</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#footer" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#apply" class="btn btn-primary" style="width: 100%;">Apply Now</a>
     </div>
   </header>
 
-  <!-- Internships Section -->
-  <section id="internships" class="container">
-    <div class="section-title">
-      <h2>Internship Opportunities</h2>
-    </div>
-
-    <div class="filters">
-      <button class="filter-btn active">All</button>
-      <button class="filter-btn">Frontend</button>
-      <button class="filter-btn">Backend</button>
-      <button class="filter-btn">Full Stack</button>
-      <button class="filter-btn">Database</button>
-      <button class="filter-btn">Tools</button>
-    </div>
-
-    <div class="internship-grid">
-      <!-- Frontend Development -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Frontend Development</h3>
-          <p><i class="fas fa-clock"></i> 3-6 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Build responsive and interactive user interfaces using modern
-            JavaScript frameworks.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">HTML/CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">React</span>
-            <span class="tag">Vue.js</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Backend Development -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Backend Development</h3>
-          <p><i class="fas fa-clock"></i> 4-6 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Develop server-side logic, databases, and APIs for web
-            applications.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Node.js</span>
-            <span class="tag">Python</span>
-            <span class="tag">Java</span>
-            <span class="tag">REST APIs</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- MERN Stack -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>MERN Stack Development</h3>
-          <p><i class="fas fa-clock"></i> 5-8 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Full-stack development using MongoDB, Express, React, and Node.js.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">MongoDB</span>
-            <span class="tag">Express</span>
-            <span class="tag">React</span>
-            <span class="tag">Node.js</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Database Management -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Database Management</h3>
-          <p><i class="fas fa-clock"></i> 3-5 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Design, implement, and maintain database systems for applications.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">SQL</span>
-            <span class="tag">MongoDB</span>
-            <span class="tag">Database Design</span>
-            <span class="tag">ETL</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Core Java -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Core Java Development</h3>
-          <p><i class="fas fa-clock"></i> 4-6 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Develop applications using Java programming language and related
-            frameworks.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Java</span>
-            <span class="tag">Spring Boot</span>
-            <span class="tag">Hibernate</span>
-            <span class="tag">OOP</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Python Development -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Python Development</h3>
-          <p><i class="fas fa-clock"></i> 3-6 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Build applications and automation scripts using Python
-            programming.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Django</span>
-            <span class="tag">Flask</span>
-            <span class="tag">Automation</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- GitHub -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>GitHub & Version Control</h3>
-          <p><i class="fas fa-clock"></i> 2-4 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Master version control workflows and collaborative development
-            with Git and GitHub.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Git</span>
-            <span class="tag">GitHub</span>
-            <span class="tag">CI/CD</span>
-            <span class="tag">Collaboration</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Postman -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>API Testing with Postman</h3>
-          <p><i class="fas fa-clock"></i> 2-3 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Learn API development and testing methodologies using Postman.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Postman</span>
-            <span class="tag">API Testing</span>
-            <span class="tag">REST</span>
-            <span class="tag">Automation</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-
-      <!-- Bootstrap -->
-      <div class="internship-card">
-        <div class="card-header">
-          <h3>Bootstrap & Responsive Design</h3>
-          <p><i class="fas fa-clock"></i> 2-4 months</p>
-        </div>
-        <div class="card-body">
-          <p>
-            Create responsive websites using Bootstrap framework and CSS
-            techniques.
-          </p>
-          <div class="tech-tags">
-            <span class="tag">Bootstrap</span>
-            <span class="tag">Responsive Design</span>
-            <span class="tag">CSS</span>
-            <span class="tag">UI/UX</span>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="#application" class="btn-apply">Apply Now</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Application Section -->
-  <section id="application" class="application-section">
-    <div class="container">
-      <div class="form-container">
-        <div class="form-title">
-          <h2>Internship Application</h2>
-          <p>Fill out the form to apply for your preferred internship</p>
-        </div>
-        <form id="internshipForm" action="https://api.web3forms.com/submit" method="POST"
-          onsubmit="return validateLinkedInFollow()">
-          <!-- Web3Forms API Key -->
-          <input type="hidden" name="access_key" value="e614be5d-1597-4a49-8f92-74035586b702" />
-
-          <!-- Redirect URL on successful submission -->
-          <input type="hidden" name="redirect" value="https://marsstrong.xyz/assets/success.html" />
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name"
-                required />
+  <main>
+    <!-- 3. Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="hero-trust">
+              <i class="fa-solid fa-code"></i>
+              <span>Explore opportunities across 9 technical domains.</span>
             </div>
-            <div class="form-group">
-              <label for="mobile">Mobile Number</label>
-              <input type="tel" id="mobile" name="mobile" class="form-control" placeholder="Enter your mobile number"
-                required />
-            </div>
-            <div class="form-group">
-              <label for="linkedinProfile">Your LinkedIn Profile URL</label>
-              <input type="url" id="linkedinProfile" name="linkedinProfile" class="form-control"
-                placeholder="Enter your LinkedIn profile URL" required />
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email"
-                required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="year">Current Year</label>
-              <select id="year" name="year" class="form-control" required>
-                <option value="" disabled selected>Select your year</option>
-                <option value="FE">First Year (FE)</option>
-                <option value="SE">Second Year (SE)</option>
-                <option value="TE">Third Year (TE)</option>
-                <option value="BE">Final Year (BE)</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="branch">Branch</label>
-              <select id="branch" name="branch" class="form-control" required>
-                <option value="" disabled selected>Select your branch</option>
-                <option value="CSE">Computer Science and Engineering</option>
-                <option value="IT">Information Technology</option>
-                <option value="CE">Computer Engineering</option>
-                <option value="SE">Software Engineering</option>
-                <option value="AIML">Artificial Intelligence and Machine Learning</option>
-                <option value="AI">Artificial Intelligence</option>
-                <option value="DS">Data Science</option>
-                <option value="CSBS">Computer Science and Business Systems</option>
-
-              </select>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="internship">Preferred Internship</label>
-            <select id="internship" name="internship" class="form-control" required>
-              <option value="" disabled selected>
-                Select internship role
-              </option>
-              <option value="Frontend">Frontend Development</option>
-              <option value="Backend">Backend Development</option>
-              <option value="MERN">MERN Stack Development</option>
-              <option value="Database">Database Management</option>
-              <option value="Java">Core Java Development</option>
-              <option value="Python">Python Development</option>
-              <option value="GitHub">GitHub & Version Control</option>
-              <option value="Postman">API Testing with Postman</option>
-              <option value="Bootstrap">Bootstrap & Responsive Design</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="message">Why are you interested in this internship? (Optional)</label>
-            <textarea id="message" name="message" class="form-control" rows="4"
-              placeholder="Briefly describe your interest and relevant skills..."></textarea>
-          </div>
-          <div class="form-group">
-            <label style="
-                  display: block;
-                  font-weight: bold;
-                  color: red;
-                  margin-bottom: 4px;
-                ">
-              Please follow
-              <a href="https://www.linkedin.com/company/marsstrong/" target="_blank" rel="noopener noreferrer"
-                id="linkedinLink" style="
-                  font-weight: bold;
-                  color: rgb(0, 13, 255);
-                ">
-                MarsStrong on LinkedIn
+            <h1 class="hero-title">Launch Your Tech Career With Marsstrong</h1>
+            <p class="hero-subtitle">
+              Discover the perfect internship opportunity to kickstart your career in Computer Science and Information Technology. Learn industry-relevant skills, work on practical projects, and take your first step towards a successful tech career.
+            </p>
+            <div class="hero-ctas">
+              <a href="#internships" class="btn btn-primary">
+                Browse Internships <i class="fa-solid fa-arrow-right"></i>
               </a>
-              to submit this form.
-            </label>
-            <label>
-              <input type="checkbox" id="followedMarsStrong" name="followedMarsStrong" disabled required />
-              I have followed MarsStrong on LinkedIn
-            </label>
+              <a href="#apply" class="btn btn-outline-light">
+                Apply Now
+              </a>
+            </div>
           </div>
 
-          <button type="submit" class="btn submit-btn">
-            Submit Application
-          </button>
-        </form>
-
-        <script>
-          const linkedinLink = document.getElementById("linkedinLink");
-          const checkbox = document.getElementById("followedMarsStrong");
-
-          linkedinLink.addEventListener("click", () => {
-            checkbox.disabled = false;
-          });
-
-          function validateLinkedInFollow() {
-            if (!checkbox.checked) {
-              alert(
-                "Please confirm that you have followed MarsStrong on LinkedIn."
-              );
-              return false;
-            }
-
-            const linkedinURL = document
-              .getElementById("linkedinProfile")
-              .value.trim();
-
-            if (!linkedinURL) {
-              alert("Please enter your LinkedIn profile URL.");
-              return false;
-            }
-
-            const linkedInPattern = /^https?:\/\/(www\.)?linkedin\.com\/.+$/i;
-            if (!linkedInPattern.test(linkedinURL)) {
-              alert("Please enter a valid LinkedIn profile URL.");
-              return false;
-            }
-
-            return true;
-          }
-        </script>
+          <div class="hero-visual reveal">
+            <div class="hero-image-frame">
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                alt="Software engineering students collaborating on technology projects"
+                width="800"
+                height="600"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="tech-float tech-float--1">
+              <i class="fa-brands fa-react" style="color: #38BDF8;"></i>
+              <span>React &amp; Node.js</span>
+            </div>
+            <div class="tech-float tech-float--2">
+              <i class="fa-brands fa-python" style="color: #FACC15;"></i>
+              <span>Python, Java &amp; SQL</span>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer>
+    <!-- 4. Internship Highlights Strip -->
+    <section class="highlights-strip" aria-label="Internship Highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-item">
+            <div class="highlight-item__icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="highlight-item__text">Multiple Technical Domains</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-item__icon"><i class="fa-regular fa-clock"></i></div>
+            <div class="highlight-item__text">Flexible Internship Durations</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-item__icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="highlight-item__text">Industry-Relevant Skills</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-item__icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <div class="highlight-item__text">Practical Learning Opportunities</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 & 6. Internship Opportunities -->
+    <section class="internships-section" id="internships">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Open Tracks</span>
+          <h2 class="section-title">Explore Internship Opportunities</h2>
+          <p class="section-subtitle">
+            Find the right opportunity to develop your technical skills and gain practical experience.
+          </p>
+        </div>
+
+        <!-- Filter Tabs & Search -->
+        <div class="filter-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter internships by category">
+            <button class="filter-tab active" data-category="All" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-category="Frontend" role="tab" aria-selected="false">Frontend</button>
+            <button class="filter-tab" data-category="Backend" role="tab" aria-selected="false">Backend</button>
+            <button class="filter-tab" data-category="Full Stack" role="tab" aria-selected="false">Full Stack</button>
+            <button class="filter-tab" data-category="Database" role="tab" aria-selected="false">Database</button>
+            <button class="filter-tab" data-category="Tools" role="tab" aria-selected="false">Tools</button>
+          </div>
+
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="internshipSearch" placeholder="Search by title, category, or tech..." aria-label="Search internships" />
+          </div>
+        </div>
+
+        <!-- 9 Internship Cards -->
+        <div class="internships-grid" id="internshipsGrid">
+          <!-- 1. Frontend Development -->
+          <article class="internship-card" data-category="Frontend" data-title="Frontend Development" data-tech="HTML/CSS JavaScript React Vue.js">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-brands fa-react"></i></div>
+              <span class="duration-badge">3–6 months</span>
+            </div>
+            <h3 class="internship-card__title">Frontend Development</h3>
+            <p class="internship-card__desc">Build responsive and interactive user interfaces using modern JavaScript frameworks.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML/CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Vue.js</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Frontend Development">Apply Now</a>
+          </article>
+
+          <!-- 2. Backend Development -->
+          <article class="internship-card" data-category="Backend" data-title="Backend Development" data-tech="Node.js Python Java REST APIs">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-solid fa-server"></i></div>
+              <span class="duration-badge">4–6 months</span>
+            </div>
+            <h3 class="internship-card__title">Backend Development</h3>
+            <p class="internship-card__desc">Develop server-side logic, databases, and APIs for web applications.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Backend Development">Apply Now</a>
+          </article>
+
+          <!-- 3. MERN Stack Development -->
+          <article class="internship-card" data-category="Full Stack" data-title="MERN Stack Development" data-tech="MongoDB Express React Node.js">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-solid fa-layer-group"></i></div>
+              <span class="duration-badge">5–8 months</span>
+            </div>
+            <h3 class="internship-card__title">MERN Stack Development</h3>
+            <p class="internship-card__desc">Full-stack development using MongoDB, Express, React, and Node.js.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="MERN Stack Development">Apply Now</a>
+          </article>
+
+          <!-- 4. Database Management -->
+          <article class="internship-card" data-category="Database" data-title="Database Management" data-tech="SQL MongoDB Database Design ETL">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-solid fa-database"></i></div>
+              <span class="duration-badge">3–5 months</span>
+            </div>
+            <h3 class="internship-card__title">Database Management</h3>
+            <p class="internship-card__desc">Design, implement, and maintain database systems for applications.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Database Design</span>
+              <span class="tech-tag">ETL</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Database Management">Apply Now</a>
+          </article>
+
+          <!-- 5. Core Java Development -->
+          <article class="internship-card" data-category="Backend" data-title="Core Java Development" data-tech="Java Spring Boot Hibernate OOP">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-brands fa-java"></i></div>
+              <span class="duration-badge">4–6 months</span>
+            </div>
+            <h3 class="internship-card__title">Core Java Development</h3>
+            <p class="internship-card__desc">Develop applications using Java programming language and related frameworks.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">Hibernate</span>
+              <span class="tech-tag">OOP</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Core Java Development">Apply Now</a>
+          </article>
+
+          <!-- 6. Python Development -->
+          <article class="internship-card" data-category="Backend" data-title="Python Development" data-tech="Python Django Flask Automation">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-brands fa-python"></i></div>
+              <span class="duration-badge">3–6 months</span>
+            </div>
+            <h3 class="internship-card__title">Python Development</h3>
+            <p class="internship-card__desc">Build applications and automation scripts using Python programming.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Automation</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Python Development">Apply Now</a>
+          </article>
+
+          <!-- 7. GitHub & Version Control -->
+          <article class="internship-card" data-category="Tools" data-title="GitHub & Version Control" data-tech="Git GitHub CI/CD Collaboration">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-brands fa-github"></i></div>
+              <span class="duration-badge">2–4 months</span>
+            </div>
+            <h3 class="internship-card__title">GitHub &amp; Version Control</h3>
+            <p class="internship-card__desc">Master version control workflows and collaborative development with Git and GitHub.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">GitHub</span>
+              <span class="tech-tag">CI/CD</span>
+              <span class="tech-tag">Collaboration</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="GitHub & Version Control">Apply Now</a>
+          </article>
+
+          <!-- 8. API Testing with Postman -->
+          <article class="internship-card" data-category="Tools" data-title="API Testing with Postman" data-tech="Postman API Testing REST Automation">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-solid fa-vial"></i></div>
+              <span class="duration-badge">2–3 months</span>
+            </div>
+            <h3 class="internship-card__title">API Testing with Postman</h3>
+            <p class="internship-card__desc">Learn API development and testing methodologies using Postman.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Postman</span>
+              <span class="tech-tag">API Testing</span>
+              <span class="tech-tag">REST</span>
+              <span class="tech-tag">Automation</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="API Testing with Postman">Apply Now</a>
+          </article>
+
+          <!-- 9. Bootstrap & Responsive Design -->
+          <article class="internship-card" data-category="Frontend" data-title="Bootstrap & Responsive Design" data-tech="Bootstrap Responsive Design CSS UI/UX">
+            <div class="internship-card__top">
+              <div class="internship-card__icon"><i class="fa-brands fa-bootstrap"></i></div>
+              <span class="duration-badge">2–4 months</span>
+            </div>
+            <h3 class="internship-card__title">Bootstrap &amp; Responsive Design</h3>
+            <p class="internship-card__desc">Create responsive websites using Bootstrap framework and CSS techniques.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Bootstrap</span>
+              <span class="tech-tag">Responsive Design</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">UI/UX</span>
+            </div>
+            <a href="#apply" class="btn btn-primary internship-card__cta" data-apply="Bootstrap & Responsive Design">Apply Now</a>
+          </article>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          <p>No internships matched your search or filter criteria. Try clearing your search or selecting "All".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 & 8. Application Section + LinkedIn Community -->
+    <section class="apply-section" id="apply">
+      <div class="container">
+        <div class="apply-grid">
+          <div class="reveal">
+            <span class="section-eyebrow section-eyebrow--purple">Application</span>
+            <h2 class="section-title">Start Your Journey With Marsstrong</h2>
+            <p class="section-subtitle">
+              Take the next step towards your technology career. Apply for an internship that matches your interests and develop skills that matter.
+            </p>
+
+            <ul class="benefits-list">
+              <li><i class="fa-solid fa-circle-check"></i> Explore different technical domains.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Develop practical technical skills.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Strengthen your professional profile.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Build your career foundation.</li>
+            </ul>
+
+            <!-- 8. Premium LinkedIn Follow Section -->
+            <div class="linkedin-card">
+              <div class="linkedin-card__header">
+                <i class="fa-brands fa-linkedin"></i>
+                <h3>Stay Connected With Marsstrong</h3>
+              </div>
+              <p>Follow Marsstrong on LinkedIn for internship updates, career opportunities, and technical learning resources.</p>
+              <a href="https://www.linkedin.com/company/marsstrong/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="linkedinFollowBtn">
+                <i class="fa-brands fa-linkedin"></i> Follow Marsstrong
+              </a>
+            </div>
+          </div>
+
+          <div class="apply-form-card reveal">
+            <form id="internshipForm" action="https://api.web3forms.com/submit" method="POST" novalidate aria-label="Internship Application Form">
+              <input type="hidden" name="access_key" value="e614be5d-1597-4a49-8f92-74035586b702" />
+              <input type="hidden" name="subject" value="New Internship Application - Marsstrong" />
+              <input type="hidden" name="from_name" value="Marsstrong Internship Portal" />
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="mobileNumber">Mobile Number *</label>
+                  <input type="tel" id="mobileNumber" name="mobileNumber" placeholder="Enter your mobile number" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="linkedinProfile">LinkedIn Profile URL *</label>
+                  <input type="url" id="linkedinProfile" name="linkedinProfile" placeholder="Enter your LinkedIn profile URL" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="emailAddress">Email Address *</label>
+                  <input type="email" id="emailAddress" name="emailAddress" placeholder="Enter your email" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="currentYear">Current Year *</label>
+                  <select id="currentYear" name="currentYear" required>
+                    <option value="">Select current year</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Final Year">Final Year</option>
+                    <option value="Graduate">Graduate</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="branch">Branch *</label>
+                  <select id="branch" name="branch" required>
+                    <option value="">Select your branch</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Computer Engineering">Computer Engineering</option>
+                    <option value="Artificial Intelligence & Machine Learning">Artificial Intelligence &amp; Machine Learning</option>
+                    <option value="Data Science">Data Science</option>
+                    <option value="Electronics & Telecommunication">Electronics &amp; Telecommunication</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="preferredInternship">Preferred Internship *</label>
+                  <select id="preferredInternship" name="preferredInternship" required>
+                    <option value="">Select an internship domain</option>
+                    <option value="Frontend Development">Frontend Development</option>
+                    <option value="Backend Development">Backend Development</option>
+                    <option value="MERN Stack Development">MERN Stack Development</option>
+                    <option value="Database Management">Database Management</option>
+                    <option value="Core Java Development">Core Java Development</option>
+                    <option value="Python Development">Python Development</option>
+                    <option value="GitHub & Version Control">GitHub &amp; Version Control</option>
+                    <option value="API Testing with Postman">API Testing with Postman</option>
+                    <option value="Bootstrap & Responsive Design">Bootstrap &amp; Responsive Design</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="interestReason">Why are you interested in this internship?</label>
+                  <textarea id="interestReason" name="interestReason" rows="3" placeholder="Share your goals or relevant coursework (optional)"></textarea>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <div class="linkedin-check-box">
+                    <p>Please follow Marsstrong on LinkedIn to submit this form.</p>
+                    <label class="checkbox-label">
+                      <input type="checkbox" id="linkedinFollowed" name="linkedinFollowed" required />
+                      <span>I have followed Marsstrong on LinkedIn</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <button type="submit" class="btn btn-primary" id="submitAppBtn" style="width: 100%;">
+                    Submit Application <i class="fa-solid fa-paper-plane"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-feedback" id="appFormFeedback" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. About Marsstrong Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80"
+              alt="Tech students learning and collaborating"
+              width="700"
+              height="440"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="reveal">
+            <span class="section-eyebrow">About Marsstrong</span>
+            <h2 class="section-title">Empowering the Next Generation of Tech Professionals</h2>
+            <p class="section-subtitle">
+              Marsstrong connects talented Computer Science and IT students with meaningful internship opportunities, helping them explore technical domains, develop practical skills, and take confident steps towards their careers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Final CTA Section -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta__inner reveal">
+          <h2 class="final-cta__title">Your Tech Career Starts Here.</h2>
+          <p class="final-cta__desc">
+            Explore internship opportunities, discover your interests, and take your first step towards becoming an industry-ready professional.
+          </p>
+          <div class="final-cta__buttons">
+            <a href="#internships" class="btn btn-primary">Explore Internships</a>
+            <a href="#apply" class="btn btn-outline-light">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer -->
+  <footer class="site-footer" id="footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-column">
-          <h3>Marsstrong</h3>
-          <p>
-            Connecting talented Computer and IT students with industry-leading
-            companies for meaningful internship experiences.
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand__name">Marsstrong</div>
+          <p class="footer-brand__desc">
+            Connecting talented Computer Science and IT students with meaningful internship opportunities.
           </p>
-          <div class="social-links">
-            <!-- <a href="#"><i class="fab fa-facebook-f"></i></a> -->
-            <!-- <a href="#"><i class="fab fa-twitter"></i></a> -->
-            <a href="https://www.linkedin.com/company/marsstrong/"><i class="fab fa-linkedin-in"></i></a>
-            <!-- <a href="#"><i class="fab fa-instagram"></i></a> -->
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/marsstrong/" target="_blank" rel="noopener noreferrer" aria-label="Marsstrong on LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
           </div>
         </div>
 
-        <div class="footer-column">
-          <h3>Quick Links</h3>
-          <a href="#internships">Browse Internships</a>
-          <a href="#application">Apply Now</a>
-          <!-- <a href="#">For Employers</a> -->
-          <!-- <a href="#">Success Stories</a> -->
-          <!-- <a href="#">FAQs</a> -->
+        <div>
+          <h3 class="footer-col__title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#internships">Browse Internships</a></li>
+            <li><a href="#apply">Apply Now</a></li>
+            <li><a href="#footer">Contact Us</a></li>
+          </ul>
         </div>
 
-        <div class="footer-column">
-          <h3>Contact Us</h3>
-          <p><i class="fas fa-map-marker-alt"></i> Mumbai: Thane, 421204</p>
-          <p><i class="fas fa-phone"></i> +91 8788015377</p>
-          <p>
-            <a href="mailto:contact@marsstrong.xyz"><i class="fas fa-envelope"></i> contact@marsstrong.xyz</a>
-          </p>
+        <div>
+          <h3 class="footer-col__title">Contact</h3>
+          <ul class="footer-links">
+            <li>Mumbai: Thane, 421204</li>
+            <li><a href="tel:+918788015377">+91 8788015377</a></li>
+            <li><a href="mailto:contact@marsstrong.xyz">contact@marsstrong.xyz</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="copyright">
+      <div class="footer-bottom">
         <p>&copy; 2023 Marsstrong. All rights reserved.</p>
       </div>
     </div>
   </footer>
-  <!-- <script src="https://checkout.razorpay.com/v1/checkout.js"></script> -->
+
   <script src="internship.js"></script>
 </body>
 
